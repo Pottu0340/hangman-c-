@@ -1,1 +1,1 @@
-# hangman-c-
+# hangman-cpp
