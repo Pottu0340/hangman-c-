@@ -3,7 +3,8 @@
 
 using namespace std;
 
-int wordPicker() {
+string wordPicker() {
     wordInt = rand() % 10;
     word = wordList[wordInt];
+    return word;
 }

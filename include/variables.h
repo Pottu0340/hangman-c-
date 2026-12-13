@@ -2,6 +2,6 @@
 #include <iostream>
 using namespace std;
 
-extern string wordList[10];
-extern int wordInt;
-extern string word;
+extern string wordList[10], word;
+extern int wordInt, guesses, wordlen;
+extern char guess;

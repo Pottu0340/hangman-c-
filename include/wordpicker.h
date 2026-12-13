@@ -2,4 +2,4 @@
 
 using namespace std;
 
-void wordPicker( void );
+string wordPicker();
